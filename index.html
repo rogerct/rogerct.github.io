@@ -1,262 +1,1386 @@
+
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
 
-        <link rel="stylesheet" href="assets/css/styles.css">
-        <!-- <meta property="og:image" content="link de la imatge" /> -->
-        
-        <meta property="og:description" content="Portfolio -- Full Stack Developer" />
-        
-        <meta property="og:url" content="http://wwww.rogerct.github.io" />
-        
-        <meta property="og:title" content="Roger Comas Torres" />
-        <!-- box and favic  -->
-        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
-        <script src="https://kit.fontawesome.com/c2adaf2c4c.js" crossorigin="anonymous"></script>
-        <link rel="shortcut icon" type="image/png" href="/assets/img/icono.png" />
-            <script src="https://cdn.jsdelivr.net/npm/p5@1.2.0/lib/p5.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-        <title>Roger Comas Torres</title>
-    </head>
-    <body>
-        <!--header-->
-        <div class="loader-wrapper">
-            <span class="loader"><span class="loader-inner"></span></span>
-        </div>
-        <header class="l-header">
-            <nav class="nav bd-grid">
-                <div>
-                    <a href="#" class="nav__logo">Roger Comas</a>
-                    
-                </div>
-                
-                <div class="nav__menu" id="nav-menu">
-                    <ul class="nav__list">
-                        <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
-                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
-                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-                        <li class="nav__item"><a href="#portfolio" class="nav__link">Portfolio</a></li>
-                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
-                        <!-- <ul class="nav__list"><li class="nav__item"><a href="#"><i class="fas fa-language fa-3x"></i></a></li> </li>
-                            <li class="nav__item">Catalan</li>
-                            <li class="nav__item">Spanish</li>
-                            <li class="nav__item">German</li>
-                        </ul> -->
-                    </ul>
-                </div>
-                
-                <div class="nav__toggle" id="nav-toggle">
-                    <i class='bx bx-menu'></i>
-                </div>
-            </nav>
-        </header>
-        
-        <main class="l-main">
-            <!--home-->
-            <section class="home" id="home">
-                <div class="home__container bd-grid">
-                    <h1 class="home__title"><span>Roger<br>Comas</span></h1>
-                    
-                    <div class="home__scroll">
-                        <a href="#about" class="home__scroll-link"><i class='bx bx-up-arrow-alt' ></i>Scroll down</a>
-                    </div>
-                    <div id="canvasDiv">
-                    
-                    </div>
-                    <!-- <img src="assets/img/fotoperfil.png" alt="" class="home__img"> -->
-                </div>
-            </section>
-            
-            <!--about page-->
-            <section class="about section" id="about">
-                <h2 class="section-title">About</h2>
+    <title>Roger Comas | Solutions Engineer</title>
 
-                <div class="about__container | bd-grid">
-                    <div class="about__img">
-                        <!-- <img src="assets/img/icono.png" alt=""> -->
-                        <img src="assets/img/fotoperfil.png" alt="" style="width: auto;">
-                        <!-- class="home__img" -->
-                    </div>
+    <meta name="description"
+          content="Roger Comas - Technical SaaS professional
+          specialising in Salesforce, APIs, SaaS integrations,
+          automation and enterprise technical solutions.">
 
-                    <div>
-                        <h2 class="about__subtitle">Roger Comas Torres</h2>
-                        <span class="about__profession">Junior Full Stack Developer</span>
-                        <p class="about__text">Tech geek who's aiming to make it big in the software industry. Loves learning about new
-                            technologies, Cloud,
-                            Cybersecurity, and software development in general. Currently inclined towards Cloud and Cybersecurity.
-                        
-                            I consider myself a computer enthusiast. Since I was very young I used several computers and, as I grew up, this
-                            hobby,
-                            was taking a more professional character. Until three years ago that I decided to pursue studies that would allow me
-                            to
-                            deepen in this wonderful world.
-                        
-                            I would like to focus my professional career on Linux environments, Cloud, and computer security. I am currently
-                            seeking
-                            an opportunity where existing skills can be used and new to be developed to their full potential. </p>
+    <meta property="og:title"
+          content="Roger Comas | Solutions Engineer">
 
-                        <div class="about__social">
-                            <a href="http://www.linkedin.com/rogerct" class="about__social-icon"><i class='bx bxl-linkedin' ></i></a>
-                            <a href="http://www.github.com/rogerct" class="about__social-icon"><i class='bx bxl-github'></i></a>
-                            <a href="http://www.instagram.com/rog3.r" class="about__social-icon"><i class='bx bxl-instagram'></i></a>
-                        </div>
-                    </div>
-                </div>
-            </section>
+    <meta property="og:description"
+          content="APIs, SaaS Integrations, Automation
+          and Enterprise Technical Solutions.">
 
-            <!--skillsss-->
-            <section class="skills section" id="skills">
-                <h2 class="section-title">Skills</h2>
+    <meta property="og:url"
+          content="https://rogerct.github.io/">
 
-                <div class="skills__container bd-grid">
-                    <div class="skills__box">
-                        <h3 class="skills__subtitle">Development</h3>
-                        <span class="skills__name">HTML</span>
-                        <span class="skills__name">CSS</span>
-                        <span class="skills__name">Javascript</span>
-                        <span class="skills__name">Ruby</span>
-                        <span class="skills__name">Python</span>
-                        <span class="skills__name">Swift</span>
-                        
-                        <h3 class="skills__subtitle">Other skills</h3>
-                        
-                        <span class="skills__name">Bash</span>
-                        <span class="skills__name">Kalilinux</span>
-                        <span class="skills__name">Flask</span>
-                        <span class="skills__name"> React</span>
-                    </div>
+    <meta property="og:type" content="website">
 
-                    <div class="skills__img">
-                        <!-- <img src="assets/img/skill.jpg" alt=""> -->
-                        <span style="font-size: 48px; color: #34385a;">
-                            <i class="fas fa-robot fa-4x" id="robot"></i>
-                          </span>
-                    </div>
-                </div>
-            </section>
+    <link rel="canonical"
+          href="https://rogerct.github.io/">
 
-            <!--portfolio-->
-            <section class="portfolio section" id="portfolio">
-                <h2 class="section-title">Portfolio</h2>
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="assets/css/styles.css">
 
-                <div class="portfolio__container bd-grid">
-                    <div class="portfolio__img">
-                        <img src="assets/img/pythonn.png" alt="">
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
 
-                        <div class="portfolio__link">
-                            <a href="https://github.com/rogerct/python-games" class="portfolio__link-name">View details</a>
-                        </div>
-                    </div>
-                    <!-- <div class="portfolio__img">
-                                                                <img src="assets/img/python.png" alt="">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
 
-                        <div class="portfolio__link">
-                            <a href="https://github.com/rogerct/python-games" class="portfolio__link-name" target="_blank">View details</a>
-                        </div>
-                    </div> -->
-                    <div class="portfolio__img">
-                        <img src="assets/img/flappy.jpg" alt="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
 
-                        <div class="portfolio__link">
-                            <a href="#" class="portfolio__link-name" target="_blank">Coming Soon</a>
-                        </div>
-                    </div>
-                    <div class="portfolio__img">
-                        <img src="assets/img/discord.jpg" alt="">
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+          rel="stylesheet">
 
-                        <div class="portfolio__link">
-                            <a href="https://repl.it/@rogerct/Botaso" target="_blank" class="portfolio__link-name">View details</a>
-                        </div>
-                    </div>
-                    <!-- <div class="portfolio__img">
-                        <img src="assets/img/work5.jpg" alt="">
+</head>
 
-                        <div class="portfolio__link">
-                            <a href="#" class="portfolio__link-name" target="_blank">View details</a>
-                        </div>
-                    </div>
-                    <div class="portfolio__img">
-                        <img src="assets/img/work6.jpg" alt="">
+<body>
 
-                        <div class="portfolio__link">
-                            <a href="#" class="portfolio__link-name" target="_blank">View details</a>
-                        </div>
-                    </div> -->
-                </div>
-            </section>
+    <!-- ================= HEADER ================= -->
 
-            <!-- CONTACT site-->
-            <section class="contact section" id="contact">
-                <h2 class="section-title">Contact</h2>
+    <header class="l-header">
 
-                <div class="contact__container bd-grid">
-                    <div class="contact__info">
-                        <h3 class="contact__subtitle">EMAIL</h3>
-                        <span class="contact__text">rcomastorres@gmail.com</span>
+        <nav class="nav bd-grid">
 
-                        <h3 class="contact__subtitle">PHONE</h3>
-                        <span class="contact__text">+49 015163526108</span>
+            <a href="#home" class="nav__logo">
+                Roger<span>.</span>
+            </a>
 
-                        <h3 class="contact__subtitle">ADRESS</h3>
-                        <span class="contact__text">Germany</span>
-                    </div>
+            <div class="nav__menu" id="nav-menu">
 
-                    <form action="" class="contact__form">
-                        <div class="contact__inputs">
-                            <input type="text" placeholder="Name" class="contact__input">
-                            <input type="mail" placeholder="Email" class="contact__input">
-                        </div>
+                <ul class="nav__list">
 
-                        <textarea name="" id="" cols="0" rows="10" class="contact__input"></textarea>
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link">
+                            Home
+                        </a>
+                    </li>
 
-                        <input type="submit" value="Enviar" class="contact__button">
-                    </form>
-                </div>
-            </section>
-        </main>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">
+                            About
+                        </a>
+                    </li>
 
-        <!-- FOOTER -->
-        <footer class="footer section">
-            <div class="footer__container bd-grid">
-                <div class="footer__data">
-                    <h2 class="footer__title">ROGER COMAS TORRES</h2>
-                    <p class="footer__text">Full Stack Developer</p>
-                </div>
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">
+                            Skills
+                        </a>
+                    </li>
 
-                <div class="footer__data">
-                    <h2 class="footer__title">EXPLORE</h2>
-                    <ul>
-                        <li><a href="#home" class="footer__link">Home</a></li>
-                        <li><a href="#about" class="footer__link">About</a></li>
-                        <li><a href="#skills" class="footer__link">Skills</a></li>
-                        <li><a href="#portfolio" class="footer__link">Portfolio</a></li>
-                        <li><a href="#Contact" class="footer__link">Contact</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer__data">
-                    <h2 class="footer__title">FOLLOW</h2>
-                    <a href="http://www.github.com/rogerct" class="footer__social"><i class='bx bxl-github'></i></a>
-                    <a href="http://www.instagram.com/rog3.r" class="footer__social"><i class='bx bxl-instagram'></i></a>
-                    <a href="#" class="footer__social"><i class='bx bxl-twitter' ></i></a>
-                </div>
+                    <li class="nav__item">
+                        <a href="#experience" class="nav__link">
+                            Experience
+                        </a>
+                    </li>
 
+                    <li class="nav__item">
+                        <a href="#portfolio" class="nav__link">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
 
             </div>
-        </footer>
 
-        <!-- scripts -->
-        <script src="https://unpkg.com/scrollreveal"></script>
+            <button class="nav__toggle"
+                    id="nav-toggle"
+                    aria-label="Toggle navigation"
+                    aria-controls="nav-menu"
+                    aria-expanded="false">
 
-        <script src="assets/js/p5.js"></script>
-        <script src="assets/js/main.js"></script>
-    <script type="text/javascript">
-        jQuery("body").prepend('<div id="preloader">Loading...</div>');
-        jQuery(document).ready(function () {
-            jQuery("#preloader").remove();
+                <i class="bx bx-menu"></i>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+    <main class="l-main">
+
+        <!-- ================= HOME ================= -->
+
+        <section class="home bd-grid" id="home">
+
+            <div class="home__data">
+
+                <div class="availability">
+
+                    <span class="status-dot"></span>
+                    Currently at Semrush
+
+                </div>
+
+                <p class="home__greeting">
+                    Hello, I'm
+                </p>
+
+                <h1 class="home__title">
+                    Roger
+                    <span class="home__title-color">
+                        Comas.
+                    </span>
+                </h1>
+
+                <h2 class="home__role">
+                    Solutions Engineer
+                </h2>
+
+                <p class="professional-headline">
+                    APIs · SaaS Integrations · Automation
+                    · Enterprise Solutions
+                </p>
+
+                <p class="home__description">
+
+                    Technical SaaS professional with over five
+                    years of experience connecting systems,
+                    solving complex technical challenges and
+                    building scalable business solutions.
+
+                </p>
+
+                <div class="home__buttons">
+
+                    <a href="#experience" class="button">
+
+                        View my experience
+                        <i class="bx bx-right-arrow-alt"></i>
+
+                    </a>
+
+                    <a href="https://github.com/rogerct"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="button button--outline">
+
+                        <i class="bx bxl-github"></i>
+                        GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="home__visual" aria-hidden="true">
+
+                <div class="terminal">
+
+                    <div class="terminal__header">
+
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+
+                        <span class="terminal__filename">
+                            roger.json
+                        </span>
+
+                    </div>
+
+                    <div class="terminal__body">
+<pre><code>{
+  <span class="code-key">"name"</span>: <span class="code-string">"Roger Comas"</span>,
+  <span class="code-key">"role"</span>: <span class="code-string">"Solutions Engineer"</span>,
+  <span class="code-key">"company"</span>: <span class="code-string">"Semrush"</span>,
+  <span class="code-key">"experience"</span>: <span class="code-string">"5+ years"</span>,
+  <span class="code-key">"focus"</span>: [
+    <span class="code-string">"APIs"</span>,
+    <span class="code-string">"Integrations"</span>,
+    <span class="code-string">"Automation"</span>,
+    <span class="code-string">"Enterprise SaaS"</span>
+  ],
+  <span class="code-key">"location"</span>: <span class="code-string">"Barcelona, Spain"</span>,
+  <span class="code-key">"continuousLearning"</span>: <span class="code-value">true</span>
+}</code></pre>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= QUICK STATS ================= -->
+
+        <section class="stats bd-grid"
+                 aria-label="Professional highlights">
+
+            <div class="stat">
+
+                <span class="stat__number">5+</span>
+                <span class="stat__label">
+                    Years in Tech
+                </span>
+
+            </div>
+
+            <div class="stat">
+
+                <span class="stat__number">4</span>
+                <span class="stat__label">
+                    Languages
+                </span>
+
+            </div>
+
+            <div class="stat">
+
+                <span class="stat__number">8</span>
+                <span class="stat__label">
+                    Years in Germany
+                </span>
+
+            </div>
+
+            <div class="stat">
+
+                <span class="stat__number">
+                    <i class="bx bx-infinite"></i>
+                </span>
+
+                <span class="stat__label">
+                    Curiosity
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="about section" id="about">
+
+            <div class="section-heading">
+
+                <span class="section-eyebrow">
+                    Get to know me
+                </span>
+
+                <h2 class="section-title">
+                    About Me
+                </h2>
+
+            </div>
+
+            <div class="about__container bd-grid">
+
+                <div class="about__img">
+
+                    <!-- Replace the URL with your existing
+                         profile image path if preferred. -->
+
+                    <div class="profile-frame">
+
+                        <span class="profile-initials"
+                              aria-hidden="true">
+                            RC
+                        </span>
+
+                        <img src="https://github.com/rogerct.png?size=600"
+                             alt="Roger Comas"
+                             loading="lazy"
+                             onerror="this.hidden = true">
+
+                    </div>
+
+                </div>
+
+                <div class="about__content">
+
+                    <h3 class="about__subtitle">
+                        Bridging technology and business.
+                    </h3>
+
+                    <p class="about__text">
+
+                        I'm a technical SaaS professional
+                        with over five years of experience
+                        across software development, technical
+                        support, enterprise applications
+                        and system integrations.
+
+                    </p>
+
+                    <p class="about__text">
+
+                        Currently, I work as a GTM Application
+                        Specialist at Semrush, where I focus
+                        on Salesforce automation, third-party
+                        integrations and business-critical
+                        applications.
+
+                    </p>
+
+                    <p class="about__text">
+
+                        My background combines programming,
+                        API troubleshooting, enterprise
+                        technical support and stakeholder
+                        collaboration, allowing me to translate
+                        complex business requirements into
+                        practical technical solutions.
+
+                    </p>
+
+                    <p class="about__text">
+
+                        Having lived in Germany for eight years,
+                        I bring an international perspective
+                        and the ability to collaborate with
+                        multicultural and distributed teams.
+
+                    </p>
+
+                    <div class="about__details">
+
+                        <div>
+
+                            <i class="bx bx-map"></i>
+                            Barcelona, Spain
+
+                        </div>
+
+                        <div>
+
+                            <i class="bx bx-briefcase"></i>
+                            GTM Application Specialist
+
+                        </div>
+
+                        <div>
+
+                            <i class="bx bx-globe"></i>
+                            Multilingual professional
+
+                        </div>
+
+                        <div>
+
+                            <i class="bx bx-code-alt"></i>
+                            Technical problem solver
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+
+        <section class="skills section section--alternate"
+                 id="skills">
+
+            <div class="section-heading">
+
+                <span class="section-eyebrow">
+                    My technical toolbox
+                </span>
+
+                <h2 class="section-title">
+                    Technical Skills
+                </h2>
+
+                <p class="section-description">
+
+                    Technologies and capabilities I use
+                    to connect applications, automate workflows
+                    and solve technical problems.
+
+                </p>
+
+            </div>
+
+            <div class="expertise-grid bd-grid">
+
+                <article class="expertise-card">
+
+                    <div class="card-icon">
+                        <i class="bx bx-git-merge"></i>
+                    </div>
+
+                    <h3>Automation &amp; Integrations</h3>
+
+                    <p>
+
+                        Connecting applications and automating
+                        business processes through APIs and
+                        integration platforms.
+
+                    </p>
+
+                    <div class="tech-tags">
+
+                        <span>REST APIs</span>
+                        <span>Webhooks</span>
+                        <span>n8n</span>
+                        <span>Workato</span>
+                        <span>Tonkean</span>
+                        <span>Salesforce Flows</span>
+
+                    </div>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-icon">
+                        <i class="bx bx-cloud"></i>
+                    </div>
+
+                    <h3>Salesforce &amp; GTM Systems</h3>
+
+                    <p>
+
+                        Supporting and improving enterprise
+                        applications across sales and
+                        go-to-market operations.
+
+                    </p>
+
+                    <div class="tech-tags">
+
+                        <span>Salesforce</span>
+                        <span>CRM Administration</span>
+                        <span>CPQ</span>
+                        <span>Zuora</span>
+                        <span>ZoomInfo</span>
+                        <span>RingLead</span>
+                        <span>Salesloft</span>
+                        <span>Calendly</span>
+                        <span>Ironclad</span>
+
+                    </div>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-icon">
+                        <i class="bx bx-code-alt"></i>
+                    </div>
+
+                    <h3>Software Development</h3>
+
+                    <p>
+
+                        Programming and scripting to build
+                        solutions, automate repetitive tasks
+                        and work with application data.
+
+                    </p>
+
+                    <div class="tech-tags">
+
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                        <span>Ruby</span>
+                        <span>SQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+
+                    </div>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-icon">
+                        <i class="bx bx-wrench"></i>
+                    </div>
+
+                    <h3>Technical Solutions</h3>
+
+                    <p>
+
+                        Investigating complex technical issues
+                        and identifying sustainable solutions
+                        across SaaS environments.
+
+                    </p>
+
+                    <div class="tech-tags">
+
+                        <span>API Troubleshooting</span>
+                        <span>Root Cause Analysis</span>
+                        <span>Enterprise SaaS</span>
+                        <span>Technical Escalations</span>
+                        <span>Data Flows</span>
+                        <span>System Integrations</span>
+
+                    </div>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-icon">
+                        <i class="bx bx-data"></i>
+                    </div>
+
+                    <h3>Systems &amp; Operations</h3>
+
+                    <p>
+
+                        Maintaining reliable business systems
+                        and supporting the lifecycle of
+                        enterprise applications.
+
+                    </p>
+
+                    <div class="tech-tags">
+
+                        <span>Data Governance</span>
+                        <span>Application Management</span>
+                        <span>Testing</span>
+                        <span>Deployment</span>
+                        <span>Process Optimisation</span>
+                        <span>Jira Service Management</span>
+
+                    </div>
+
+                </article>
+
+                <article class="expertise-card">
+
+                    <div class="card-icon">
+                        <i class="bx bx-group"></i>
+                    </div>
+
+                    <h3>Business &amp; Communication</h3>
+
+                    <p>
+
+                        Bridging technical and business teams
+                        through clear communication and
+                        collaborative problem solving.
+
+                    </p>
+
+                    <div class="tech-tags">
+
+                        <span>Stakeholder Management</span>
+                        <span>Requirements Gathering</span>
+                        <span>Enterprise Customers</span>
+                        <span>Technical Documentation</span>
+                        <span>Cross-functional Collaboration</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= EXPERIENCE ================= -->
+
+        <section class="experience section"
+                 id="experience">
+
+            <div class="section-heading">
+
+                <span class="section-eyebrow">
+                    My professional journey
+                </span>
+
+                <h2 class="section-title">
+                    Professional Experience
+                </h2>
+
+                <p class="section-description">
+
+                    From software development and technical
+                    support to enterprise systems, integrations
+                    and automation.
+
+                </p>
+
+            </div>
+
+            <div class="career-timeline bd-grid">
+
+                <!-- Current role -->
+
+                <article class="career-card">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="career-header">
+
+                        <div class="company-icon">
+
+                            <i class="bx bx-rocket"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span class="career-status">
+                                Current Position
+                            </span>
+
+                            <h3>GTM Application Specialist</h3>
+
+                            <h4>Semrush</h4>
+
+                            <p class="career-date">
+
+                                <i class="bx bx-calendar"></i>
+                                December 2025 – Present · Remote
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <p class="career-description">
+
+                        Supporting the development, integration
+                        and optimisation of business-critical
+                        go-to-market applications.
+
+                    </p>
+
+                    <ul class="career-responsibilities">
+
+                        <li>
+
+                            Design and maintain Salesforce
+                            Flows and third-party integrations.
+
+                        </li>
+
+                        <li>
+
+                            Collaborate with IT and business
+                            stakeholders to translate requirements
+                            into technical solutions.
+
+                        </li>
+
+                        <li>
+
+                            Troubleshoot complex issues involving
+                            SaaS applications, APIs and
+                            application data flows.
+
+                        </li>
+
+                        <li>
+
+                            Support testing, deployment and
+                            optimisation of enterprise
+                            applications.
+
+                        </li>
+
+                        <li>
+
+                            Improve the reliability and
+                            efficiency of GTM systems and
+                            operational workflows.
+
+                        </li>
+
+                    </ul>
+
+                    <div class="tech-tags">
+
+                        <span>Salesforce</span>
+                        <span>Automation</span>
+                        <span>REST APIs</span>
+                        <span>GTM Systems</span>
+                        <span>Integrations</span>
+
+                    </div>
+
+                </article>
+
+                <!-- Previous role -->
+
+                <article class="career-card">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="career-header">
+
+                        <div class="company-icon">
+
+                            <i class="bx bx-cloud"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h3>Sales Application Specialist</h3>
+
+                            <h4>Semrush</h4>
+
+                            <p class="career-date">
+
+                                <i class="bx bx-calendar"></i>
+                                April 2025 – December 2025
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <p class="career-description">
+
+                        Salesforce administration and
+                        enterprise application management
+                        across sales technology and
+                        go-to-market operations.
+
+                    </p>
+
+                    <ul class="career-responsibilities">
+
+                        <li>
+
+                            Managed Salesforce configurations
+                            and CRM administration.
+
+                        </li>
+
+                        <li>
+
+                            Acted as a technical owner and
+                            point of contact for CRM-related
+                            initiatives.
+
+                        </li>
+
+                        <li>
+
+                            Supported sales applications
+                            including CPQ, Zuora, ZoomInfo,
+                            RingLead and Salesloft.
+
+                        </li>
+
+                        <li>
+
+                            Worked on system integrations,
+                            data governance and operational
+                            process improvements.
+
+                        </li>
+
+                        <li>
+
+                            Collaborated with stakeholders
+                            across IT and business teams.
+
+                        </li>
+
+                    </ul>
+
+                    <div class="tech-tags">
+
+                        <span>Salesforce Admin</span>
+                        <span>CRM</span>
+                        <span>Sales Technology</span>
+                        <span>RevOps</span>
+                        <span>Data Governance</span>
+
+                    </div>
+
+                </article>
+
+                <!-- Earlier experience -->
+
+                <article class="career-card">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="career-header">
+
+                        <div class="company-icon">
+
+                            <i class="bx bx-support"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h3>
+
+                                Technical Support &amp;
+                                Software Development
+
+                            </h3>
+
+                            <h4>Earlier Career Experience</h4>
+
+                        </div>
+
+                    </div>
+
+                    <p class="career-description">
+
+                        A technical foundation combining
+                        software development, advanced
+                        troubleshooting and customer-facing
+                        technical support.
+
+                    </p>
+
+                    <ul class="career-responsibilities">
+
+                        <li>
+
+                            Investigated technical issues
+                            across SaaS products and
+                            application integrations.
+
+                        </li>
+
+                        <li>
+
+                            Troubleshot APIs and complex
+                            technical problems.
+
+                        </li>
+
+                        <li>
+
+                            Provided technical support to
+                            customers in international
+                            environments.
+
+                        </li>
+
+                        <li>
+
+                            Developed programming and
+                            problem-solving skills through
+                            software development experience.
+
+                        </li>
+
+                        <li>
+
+                            Collaborated on technical
+                            escalations and process
+                            improvements.
+
+                        </li>
+
+                    </ul>
+
+                    <div class="tech-tags">
+
+                        <span>Technical Support</span>
+                        <span>Software Development</span>
+                        <span>APIs</span>
+                        <span>Problem Solving</span>
+                        <span>SaaS</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= LANGUAGES ================= -->
+
+        <section class="languages section section--alternate"
+                 id="languages">
+
+            <div class="section-heading">
+
+                <span class="section-eyebrow">
+                    International background
+                </span>
+
+                <h2 class="section-title">
+                    Languages
+                </h2>
+
+            </div>
+
+            <div class="language-grid bd-grid">
+
+                <article class="language-card">
+
+                    <span class="language-code">ES</span>
+
+                    <h3>Spanish</h3>
+
+                    <p>Native</p>
+
+                </article>
+
+                <article class="language-card">
+
+                    <span class="language-code">CA</span>
+
+                    <h3>Catalan</h3>
+
+                    <p>Native</p>
+
+                </article>
+
+                <article class="language-card">
+
+                    <span class="language-code">EN</span>
+
+                    <h3>English</h3>
+
+                    <p>Professional proficiency</p>
+
+                </article>
+
+                <article class="language-card">
+
+                    <span class="language-code">DE</span>
+
+                    <h3>German</h3>
+
+                    <p>B2 · Professional proficiency</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+
+        <section class="portfolio section" id="portfolio">
+
+            <div class="section-heading">
+
+                <span class="section-eyebrow">
+                    Building and experimenting
+                </span>
+
+                <h2 class="section-title">
+                    Projects &amp; Technical Interests
+                </h2>
+
+                <p class="section-description">
+
+                    Areas I enjoy exploring through personal
+                    projects, technical experimentation
+                    and continuous learning.
+
+                </p>
+
+            </div>
+
+            <div class="portfolio__container bd-grid">
+
+                <article class="project-card">
+
+                    <div class="project-visual">
+
+                        <i class="bx bx-git-merge"></i>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>Workflow Automation</h3>
+
+                        <p>
+
+                            Exploring workflow automation,
+                            API integrations and intelligent
+                            business processes using tools
+                            such as n8n.
+
+                        </p>
+
+                        <div class="tech-tags">
+
+                            <span>n8n</span>
+                            <span>APIs</span>
+                            <span>Automation</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-visual">
+
+                        <i class="bx bx-code-block"></i>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>Software Development</h3>
+
+                        <p>
+
+                            Personal coding projects,
+                            programming experiments and
+                            practical technical solutions.
+
+                        </p>
+
+                        <div class="tech-tags">
+
+                            <span>Python</span>
+                            <span>JavaScript</span>
+                            <span>Ruby</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-visual">
+
+                        <i class="bx bx-brain"></i>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>AI &amp; Intelligent Integrations</h3>
+
+                        <p>
+
+                            Exploring how AI-powered tools
+                            and integrations can improve
+                            productivity, automate tasks and
+                            connect existing systems.
+
+                        </p>
+
+                        <div class="tech-tags">
+
+                            <span>AI</span>
+                            <span>Automation</span>
+                            <span>Integrations</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!--
+                To restore your original project images,
+                replace a project-visual div with:
+
+                <div class="portfolio__img">
+                    <img src="YOUR-EXISTING-IMAGE-PATH"
+                         alt="Project name"
+                         loading="lazy">
+                </div>
+            -->
+
+            <div class="projects-button">
+
+                <a href="https://github.com/rogerct"
+                   class="button button--outline"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <i class="bx bxl-github"></i>
+                    Explore my GitHub
+
+                    <i class="bx bx-right-arrow-alt"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+
+        <section class="contact section" id="contact">
+
+            <div class="contact__container bd-grid">
+
+                <div class="contact__content">
+
+                    <span class="contact__eyebrow">
+                        Let's connect
+                    </span>
+
+                    <h2>
+
+                        Technology. People.<br>
+                        Better solutions.
+
+                    </h2>
+
+                    <p>
+
+                        I'm always interested in connecting
+                        with people who are passionate about
+                        SaaS, integrations, automation and
+                        solving meaningful technical challenges.
+
+                    </p>
+
+                    <div class="contact__buttons">
+
+                        <a href="https://github.com/rogerct"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="button button--white">
+
+                            <i class="bx bxl-github"></i>
+                            GitHub
+
+                        </a>
+
+                        <!-- Add your LinkedIn profile here:
+
+                        <a href="YOUR-LINKEDIN-URL"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="button button--white">
+
+                            <i class="bx bxl-linkedin"></i>
+                            LinkedIn
+
+                        </a>
+
+                        -->
+
+                    </div>
+
+                </div>
+
+                <div class="contact__icon"
+                     aria-hidden="true">
+
+                    <i class="bx bx-conversation"></i>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer__container bd-grid">
+
+            <div>
+
+                <a href="#home" class="footer__logo">
+                    Roger<span>.</span>
+                </a>
+
+                <p class="footer__description">
+
+                    Solutions Engineering · Automation
+                    · Enterprise SaaS
+
+                </p>
+
+            </div>
+
+            <div class="footer__social">
+
+                <a href="https://github.com/rogerct"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">
+
+                    <i class="bx bxl-github"></i>
+
+                </a>
+
+                <a href="#home" aria-label="Back to top">
+
+                    <i class="bx bx-up-arrow-alt"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer__bottom bd-grid">
+
+            <p>
+
+                &copy; <span id="current-year">2026</span>
+                Roger Comas.
+
+            </p>
+
+            <p>Built with HTML, CSS and JavaScript.</p>
+
+        </div>
+
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        // Mobile navigation
+
+        const navToggle =
+            document.getElementById('nav-toggle');
+
+        const navMenu =
+            document.getElementById('nav-menu');
+
+        const navLinks =
+            document.querySelectorAll('.nav__link');
+
+        function closeMenu() {
+
+            navMenu.classList.remove('show');
+
+            navToggle.setAttribute(
+                'aria-expanded', 'false'
+            );
+
+            navToggle.innerHTML =
+                '<i class="bx bx-menu"></i>';
+
+        }
+
+        navToggle.addEventListener('click', () => {
+
+            const isOpen =
+                navMenu.classList.toggle('show');
+
+            navToggle.setAttribute(
+                'aria-expanded', String(isOpen)
+            );
+
+            navToggle.innerHTML = isOpen
+                ? '<i class="bx bx-x"></i>'
+                : '<i class="bx bx-menu"></i>';
+
         });
+
+        navLinks.forEach(link => {
+
+            link.addEventListener('click', closeMenu);
+
+        });
+
+        document.addEventListener('keydown', event => {
+
+            if (event.key === 'Escape') {
+                closeMenu();
+            }
+
+        });
+
+        // Active navigation link
+
+        const sections =
+            document.querySelectorAll('main section[id]');
+
+        function updateActiveLink() {
+
+            const scrollPosition = window.scrollY + 120;
+
+            let currentSection = 'home';
+
+            sections.forEach(section => {
+
+                if (scrollPosition >= section.offsetTop) {
+                    currentSection = section.id;
+                }
+
+            });
+
+            if (currentSection === 'languages') {
+                currentSection = 'experience';
+            }
+
+            navLinks.forEach(link => {
+
+                const active =
+                    link.getAttribute('href') ===
+                    '#' + currentSection;
+
+                link.classList.toggle('active', active);
+
+                if (active) {
+                    link.setAttribute(
+                        'aria-current', 'location'
+                    );
+                } else {
+                    link.removeAttribute('aria-current');
+                }
+
+            });
+
+        }
+
+        window.addEventListener(
+            'scroll',
+            updateActiveLink,
+            { passive: true }
+        );
+
+        updateActiveLink();
+
+        // Dynamic footer year
+
+        document.getElementById('current-year')
+            .textContent = new Date().getFullYear();
+
     </script>
-    </body>
+
+</body>
+
 </html>
